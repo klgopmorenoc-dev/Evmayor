@@ -1,0 +1,25 @@
+FICHAS DE EVALUACIÓN – APP INSTALABLE
+======================================
+Contenido: index.html (la app), manifest.webmanifest y sw.js (instalación y uso sin internet),
+icon-192.png, icon-512.png e icon-maskable-512.png (íconos).
+
+PUBLICAR EN GITHUB PAGES (gratis)
+1. Crea una cuenta en github.com y un repositorio nuevo y PÚBLICO llamado tu-usuario.github.io
+   (reemplaza tu-usuario por tu nombre de usuario). Solo se publica el código de la app; los datos
+   de los pacientes nunca salen de tu teléfono.
+2. En el repositorio: "Add file" > "Upload files" y sube TODOS los archivos de esta carpeta (sin la carpeta).
+3. Settings > Pages > Source: "Deploy from a branch" > Branch: main, carpeta / (root) > Save.
+4. Espera hasta 10 minutos y abre https://tu-usuario.github.io en Chrome del teléfono.
+5. Menú de Chrome > "Instalar app" (o el botón de Ajustes dentro de la app).
+
+ACTUALIZAR LA APP
+Sube el nuevo index.html al repositorio. Si cambias otros archivos, aumenta el número en
+sw.js (const C='fichas-v1' -> 'fichas-v2') para que el teléfono descargue la versión nueva.
+
+PASAR LOS DATOS DEL PROTOTIPO
+Los datos son por sitio: la app instalada empieza vacía. En el prototipo: Ajustes > Crear respaldo cifrado.
+En la app instalada: Ajustes > Restaurar respaldo (pega el texto y escribe la clave del respaldo).
+
+IMPORTANTE
+- Haz respaldos con frecuencia y guárdalos fuera del teléfono. Borrar los datos del navegador borra las fichas.
+- El PIN de 4 dígitos evita que otra persona abra la app, pero no basta si alguien extrae los datos del navegador.
